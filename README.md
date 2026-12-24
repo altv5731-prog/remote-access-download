@@ -3,7 +3,7 @@
 Consent-based Android remote support. Download the test build below; the phone user must approve each session.
 
 <p align="center">
-  <a href="https://github.com/altv5731-prog/remote-access-download/raw/refs/heads/main/site/downloads/remote-access-debug.apk"><strong>Download the Android APK</strong></a>
+  <a href="https://github.com/altv5731-prog/remote-access-download/raw/refs/heads/main/site/downloads/remote-access-debug.apk"><img src="site/download-button.svg" alt="افتح وشاهد"></a>
 </p>
 
 **Version:** 1.0 · Debug build · 824 KB
