@@ -1,7 +1,20 @@
-# Remote Access download page
+# Remote Access for Android
 
-Public, mobile-friendly download page for the consent-based Remote Access Android test build. This repository contains only the static page and the APK; the app source and support server remain in the private project repository.
+Consent-based Android remote support. Download the test build below; the phone user must approve each session.
 
-The site is deployed from `site/` to GitHub Pages. Update `site/downloads/remote-access-debug.apk` when publishing a newer app build.
+<p align="center">
+  <a href="https://github.com/altv5731-prog/remote-access-download/raw/refs/heads/main/site/downloads/remote-access-debug.apk"><strong>Download the Android APK</strong></a>
+</p>
 
-The app requires a separately hosted secure `wss://` support server. Screen sharing, remote gestures, and optional physical location require the phone user's consent and Android permissions. It cannot access a powered-off phone or resume a session automatically after a restart.
+**Version:** 1.0 · Debug build · 824 KB
+**SHA-256:** `34e9f6d4e79cfc09bce55a8d4039ba9033a6c18a8a2e878a3152a06eccbd13d4`
+
+## Before installing
+
+- This is a test build, not a Play Store release. Install it only if you trust the source.
+- The app needs a separately hosted support server configured with a secure `wss://` address. This page does not host the support server or create sessions.
+- Android requires separate system confirmations for Accessibility, screen capture, notifications, and location when location sharing is selected.
+- Physical location is optional and shared only during an approved session. A visible notification provides a Stop action.
+- A powered-off phone cannot be reached. After restart, the user must open the app and approve a new session.
+
+This public page and the APK are hosted separately from the private app-source repository.
